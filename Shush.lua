@@ -2,7 +2,8 @@
 -- Features: keyword list, recently silenced log, opposing-faction filter in non-PvP zones, on/off toggle.
 
 local ADDON_NAME = ...
-local PREFIX = "|cff66ccffShush|r: "
+local TAG = "|cff33ff99Shush|r"
+local ADDON_VERSION = GetAddOnMetadata("Shush", "Version") or "?"
 
 local defaults = {
     enabled = true,
@@ -20,8 +21,16 @@ local RACE_FACTION = {
     Troll = "Horde", BloodElf = "Horde",
 }
 
+local function Log(msg)
+    DEFAULT_CHAT_FRAME:AddMessage(TAG .. " " .. msg)
+end
+
 local function Print(msg)
-    DEFAULT_CHAT_FRAME:AddMessage(PREFIX .. msg)
+    Log(msg)
+end
+
+local function LogLoad(hint)
+    Log("v" .. ADDON_VERSION .. " loaded." .. (hint and (" " .. hint) or ""))
 end
 
 ---------------------------------------------------------------------------
@@ -213,5 +222,5 @@ frame:SetScript("OnEvent", function(self, event, name)
     end
 
     self:UnregisterEvent("ADDON_LOADED")
-    Print("loaded. Type /shush for help.")
+    LogLoad("Type /shush for help.")
 end)

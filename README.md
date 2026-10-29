@@ -23,7 +23,7 @@ chatter outside PvP zones, and print what got muted in chat with one command.
    ```
 
 2. Restart the game client (or use `/reload`, if you have it).
-3. Look for the load message in chat: **Shush loaded. Type /shush for help.**
+3. Look for the load message in chat: **Shush v1.0.1 loaded. Type /shush for help.**
 
 > [!NOTE]
 > Requires the WotLK 3.3.5a client (interface version 30300).
