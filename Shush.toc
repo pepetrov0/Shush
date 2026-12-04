@@ -2,7 +2,7 @@
 ## Title: Shush
 ## Notes: Silences chat by keyword and hides opposing-faction chatter in non-PvP zones.
 ## Author: Petar Petrov
-## Version: 1.0.1
+## Version: 1.0.2
 ## SavedVariables: ShushDB
 
 Shush.lua
