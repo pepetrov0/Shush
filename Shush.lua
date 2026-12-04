@@ -54,8 +54,10 @@ local function GetAuthorFaction(guid)
 end
 
 local function MatchesWord(msg)
+    local words = ShushDB.words
+    if #words == 0 then return nil end -- don't allocate a lowered copy for nothing
     local lowered = msg:lower()
-    for _, word in ipairs(ShushDB.words) do
+    for _, word in ipairs(words) do
         if lowered:find(word, 1, true) then
             return word
         end
