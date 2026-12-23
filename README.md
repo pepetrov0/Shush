@@ -71,3 +71,7 @@ a non-PvP area. Whispers are never filtered by faction, and inside PvP zones (ba
 arenas, hostile, contested or combat zones) the filter stays off so you can read enemy banter.
 
 Both filters can be toggled independently — see [Usage](#usage).
+
+## License
+
+[MIT](LICENSE)
